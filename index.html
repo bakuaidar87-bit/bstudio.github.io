@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B STUDIO — Дизайн. Идеи. Характер.</title>
+  <meta name="description" content="B STUDIO — дизайн-студия. Сайты, афиши, каталоги услуг и интерфейсы с характером." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="logo-b">B</div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <div id="cursorGlow" class="cursor-glow" aria-hidden="true"></div>
+  <div id="cursorDot" class="cursor-dot" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a href="#top" class="brand" data-magnetic>
+      <span class="brand-b">B</span>
+      <span>B STUDIO</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#projects">Проекты</a>
+      <a href="#about">О студии</a>
+      <a href="#services">Услуги</a>
+      <a href="#process">Процесс</a>
+      <a href="#pricing">Цены</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button id="themeToggle" class="btn btn-ghost" data-magnetic title="Сменить тему">☀ / ☾</button>
+      <button id="openCmdBtn" class="btn btn-ghost">Команды <kbd>Ctrl+K</kbd></button>
+      <button id="toggleFavOnlyBtn" class="btn btn-outline">★ <span id="favCountBadge">0</span></button>
+      <button id="menuToggleBtn" class="btn btn-primary" data-magnetic>МЕНЮ ↗</button>
+    </div>
+  </header>
+
+  <aside id="drawerMenu" class="drawer hidden">
+    <div class="drawer-backdrop" data-close="drawer"></div>
+    <div class="drawer-panel">
+      <button class="drawer-close" data-close="drawer">✕</button>
+      <p class="eyebrow">B STUDIO — НАВИГАЦИЯ</p>
+      <ul class="drawer-list">
+        <li><a href="#projects">01. Проекты</a></li>
+        <li><a href="#about">02. О студии</a></li>
+        <li><a href="#services">03. Услуги</a></li>
+        <li><a href="#process">04. Процесс</a></li>
+        <li><a href="#reviews">05. Отзывы</a></li>
+        <li><a href="#pricing">06. Цены</a></li>
+        <li><a href="#faq">07. FAQ</a></li>
+        <li><a href="#contacts">08. Контакты</a></li>
+      </ul>
+      <a href="https://t.me/gemboy1" target="_blank" rel="noopener" class="btn btn-primary full-w">Написать @gemboy1</a>
+    </div>
+  </aside>
+
+  <main id="top">
+    <section class="hero">
+      <div class="orb orb-1" data-parallax="0.18"></div>
+      <div class="orb orb-2" data-parallax="-0.12"></div>
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow reveal">B STUDIO · ДИЗАЙН-ПРАКТИКА</p>
+          <h1 class="souffle-title">
+            <span>Дизайн.</span>
+            <span>Идеи.</span>
+            <span class="accent-text">Характер.</span>
+          </h1>
+          <p class="hero-lead reveal">
+            Цифровые проекты, которые хочется рассматривать. Красиво. Удобно. Со смыслом.
+          </p>
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary" data-magnetic>СМОТРЕТЬ ПРОЕКТЫ ↓</a>
+            <a href="https://t.me/gemboy1" target="_blank" rel="noopener" class="btn btn-outline" data-magnetic>Telegram @gemboy1</a>
+          </div>
+        </div>
+        <div class="hero-metrics reveal">
+          <div class="metric-card"><strong class="counter" data-target="120">0</strong><span>Запущенных продуктов</span></div>
+          <div class="metric-card"><strong class="counter" data-target="98">0</strong><span>% клиентов возвращаются</span></div>
+          <div class="metric-card"><strong class="counter" data-target="14">0</strong><span>Наград и отметок</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>B STUDIO · САЙТЫ И АФИШИ · КАТАЛОГИ УСЛУГ · ЦИФРОВЫЕ ФЛАГМАНЫ · MOTION · UX/UI ·</span>
+        <span>B STUDIO · САЙТЫ И АФИШИ · КАТАЛОГИ УСЛУГ · ЦИФРОВЫЕ ФЛАГМАНЫ · MOTION · UX/UI ·</span>
+      </div>
+    </div>
+
+    <section id="projects" class="section container">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">НАШИ ПРОЕКТЫ — <span id="projectsTotalBadge">08</span></p>
+          <h2>Истории, собранные в интерфейсы</h2>
+          <p class="section-note">Примеры направлений интерфейса и концептов, не готовые скриншоты сайтов.</p>
+        </div>
+        <div class="view-switcher">
+          <button class="view-btn active" data-view="grid">⊞ Сетка</button>
+          <button class="view-btn" data-view="large">▭ Крупно</button>
+          <button class="view-btn" data-view="list">☰ Список</button>
+        </div>
+      </div>
+
+      <div class="controls-panel reveal">
+        <div class="search-box">
+          <span>🔍</span>
+          <input id="searchInput" type="text" placeholder="Поиск по названию, описанию, категории... (/)" autocomplete="off" />
+          <button id="clearSearchBtn" class="icon-btn hidden">✕</button>
+        </div>
+        <div class="filters-row">
+          <select id="categoryFilter">
+            <option value="all">Все категории</option>
+            <option value="События и афиша">События и афиша</option>
+            <option value="Услуги и студия">Услуги и студия</option>
+            <option value="Бизнес и рост">Бизнес и рост</option>
+            <option value="Дом и комфорт">Дом и комфорт</option>
+          </select>
+          <select id="typeFilter">
+            <option value="all">Все типы</option>
+            <option value="Флагман">Флагман</option>
+            <option value="Коммерческий">Коммерческий</option>
+            <option value="Концепт">Концепт</option>
+          </select>
+          <select id="popularityFilter">
+            <option value="0">Любая популярность</option>
+            <option value="80">Высокая (80+)</option>
+            <option value="92">Хиты (92+)</option>
+          </select>
+          <select id="dateFilter">
+            <option value="all">Все годы</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+          </select>
+          <select id="sortSelect">
+            <option value="newest">Сначала новые</option>
+            <option value="oldest">Сначала старые</option>
+            <option value="popular">По популярности</option>
+            <option value="title">По названию (А–Я)</option>
+          </select>
+          <button id="resetFiltersBtn" class="btn btn-ghost">Сбросить</button>
+        </div>
+      </div>
+
+      <div id="recentSection" class="recent-wrap hidden">
+        <div class="recent-head">
+          <h3>Недавно просмотренные</h3>
+          <button id="clearRecentBtn" class="link-btn">Очистить</button>
+        </div>
+        <div id="recentList" class="recent-list"></div>
+      </div>
+
+      <div class="results-meta">
+        <span id="resultsCount">Показано: 8 проектов</span>
+        <span class="hints"><kbd>/</kbd> поиск · <kbd>Ctrl+K</kbd> команды · <kbd>←</kbd><kbd>→</kbd> кейсы · <kbd>Esc</kbd> закрыть</span>
+      </div>
+
+      <div id="gallery" class="gallery view-grid"></div>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <p class="eyebrow">О СТУДИИ</p>
+      <h2>История, команда и философия</h2>
+      <div class="grid-3">
+        <article class="card-box"><h3>История</h3><p>B STUDIO собирает сайты-события, каталоги услуг и продуктовые лендинги, которые выделяются в ленте.</p></article>
+        <article class="card-box"><h3>Команда</h3><p>Дизайнер интерфейсов, арт-директор и верстальщик ведут проект от идеи до запуска на телефоне и ПК.</p></article>
+        <article class="card-box"><h3>Философия</h3><p>Красиво. Удобно. Со смыслом. Сначала понятная структура и заявка, потом эффекты.</p></article>
+      </div>
+    </section>
+
+    <section id="services" class="section container reveal">
+      <p class="eyebrow">УСЛУГИ</p>
+      <h2>Направления работы</h2>
+      <div class="grid-2">
+        <div class="card-box"><h3>Фестивали, афиши и календари</h3><p>Расписание по дням, карточки спикеров, билетные сценарии и яркий визуальный ритм.</p></div>
+        <div class="card-box"><h3>Сайты студий, салонов и витрин</h3><p>Прайс-листы, блоки обучения, мини-магазин и быстрая запись клиента.</p></div>
+        <div class="card-box"><h3>Лендинги для бизнеса и роста</h3><p>Презентация продукта, кейсы, расчёты и формы заявок без лишнего шума.</p></div>
+        <div class="card-box"><h3>Motion и интерактив</h3><p>Плавный скролл, параллакс, 3D-карточки, полноэкранный просмотр и адаптив.</p></div>
+      </div>
+    </section>
+
+    <section id="process" class="section container reveal">
+      <p class="eyebrow">ПРОЦЕСС</p>
+      <h2>Этапы создания проекта</h2>
+      <div class="process-grid">
+        <div class="step"><span>01</span><h3>Разбор</h3><p>Ниша, референсы, цель и сроки.</p></div>
+        <div class="step"><span>02</span><h3>Структура</h3><p>Экраны, тексты и логика заявки.</p></div>
+        <div class="step"><span>03</span><h3>Дизайн</h3><p>Сетка, типографика и анимации.</p></div>
+        <div class="step"><span>04</span><h3>Запуск</h3><p>Сборка, тесты и передача файлов.</p></div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section container reveal">
+      <p class="eyebrow">ОТЗЫВЫ</p>
+      <h2>Что говорят клиенты</h2>
+      <div class="grid-3">
+        <blockquote class="card-box quote"><p>«Программу и спикеров стали находить в два клика, а трафик с соцсетей удерживается дольше.»</p><footer>Команда события · ИНАЧЕ</footer></blockquote>
+        <blockquote class="card-box quote"><p>«Прайс, обучение и магазин встали в одну сетку — клиенты сразу понимают, что выбрать.»</p><footer>Студия услуг · 365 DAYS</footer></blockquote>
+        <blockquote class="card-box quote"><p>«Календарь по дням и карточки площадок отлично подошли под сезонный запуск.»</p><footer>Городская афиша · ДУБ И ЁЛКА</footer></blockquote>
+      </div>
+    </section>
+
+    <section id="pricing" class="section container reveal">
+      <p class="eyebrow">ЦЕНЫ</p>
+      <h2>Пакеты услуг</h2>
+      <div class="grid-3">
+        <div class="card-box price-card">
+          <span class="tag">Старт</span>
+          <h3>Landing / Афиша</h3>
+          <p class="price">от 20 000 сом</p>
+          <p>Продуманный одностраничник, адаптив, базовые анимации и форма заявки.</p>
+        </div>
+        <div class="card-box price-card featured">
+          <span class="tag">Флагман</span>
+          <h3>Сайт-история + каталог</h3>
+          <p class="price">от 40 000 сом</p>
+          <p>Расширенная структура, фильтры/расписание, полноэкранный просмотр и motion-эффекты.</p>
+        </div>
+        <div class="card-box price-card">
+          <span class="tag">Партнёрство</span>
+          <h3>Продукт / Команда</h3>
+          <p class="price">по запросу</p>
+          <p>Индивидуальные сценарии, развитие интерфейса и поддержка после запуска.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section container reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2>Ответы на вопросы</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Сколько стоит старт и флагман?</summary><p>Пакет «Старт» — от 20 000 сом, «Флагман» — от 40 000 сом, «Партнёрство» рассчитывается индивидуально.</p></details>
+        <details class="faq-item"><summary>Можно сделать стиль как на примерах?</summary><p>Да: тёмный контрастный фестиваль, каталоговая сетка студии или светлая календарная афиша — подстраиваем под задачу.</p></details>
+        <details class="faq-item"><summary>Куда писать для заказа?</summary><p>Напрямую в Telegram <a href="https://t.me/gemboy1" target="_blank" rel="noopener">@gemboy1</a>.</p></details>
+      </div>
+    </section>
+
+    <section id="contacts" class="section container reveal">
+      <p class="eyebrow">КОНТАКТЫ</p>
+      <h2>Начнём проект</h2>
+      <div class="contact-grid">
+        <form id="contactForm" class="card-box form-grid">
+          <input type="text" name="name" placeholder="Ваше имя" required />
+          <input type="text" name="contact" placeholder="Ваш Telegram или телефон" required />
+          <textarea name="message" rows="4" placeholder="Какой сайт нужен, пример и сроки" required></textarea>
+          <button type="submit" class="btn btn-primary" data-magnetic>Отправить заявку</button>
+        </form>
+        <div class="card-box contact-side">
+          <h3>Прямая связь</h3>
+          <p>Telegram: <a href="https://t.me/gemboy1" target="_blank" rel="noopener">@gemboy1</a></p>
+          <p>Работаем онлайн, сдаём адаптив под телефон и ПК.</p>
+          <a href="https://t.me/gemboy1" target="_blank" rel="noopener" class="btn btn-outline">Открыть чат @gemboy1</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="projectModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="modal"></div>
+    <div class="modal-content">
+      <button class="modal-close" data-close="modal">✕</button>
+      <button id="prevProjectBtn" class="modal-nav modal-prev">‹</button>
+      <button id="nextProjectBtn" class="modal-nav modal-next">›</button>
+      <div class="modal-grid">
+        <div class="modal-media"><img id="modalImage" src="" alt="" /></div>
+        <div class="modal-info">
+          <div class="modal-tags">
+            <span id="modalCategory" class="tag"></span>
+            <span id="modalType" class="tag tag-soft"></span>
+            <span id="modalDate" class="tag tag-soft"></span>
+          </div>
+          <h2 id="modalTitle"></h2>
+          <p id="modalSubtitle" class="modal-sub"></p>
+          <p id="modalDescription" class="modal-desc"></p>
+          <div class="modal-stats">
+            <div><strong id="modalPopularity">0</strong><span>рейтинг</span></div>
+            <div><strong id="modalViews">0</strong><span>просмотров</span></div>
+          </div>
+          <div class="modal-actions">
+            <button id="modalFavBtn" class="btn btn-primary">★ В избранное</button>
+            <button id="modalCopyBtn" class="btn btn-outline">🔗 Ссылка</button>
+            <button id="modalShareBtn" class="btn btn-outline">↗ Поделиться</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="cmdPalette" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="cmd"></div>
+    <div class="cmd-box">
+      <input id="cmdInput" type="text" placeholder="Команда или название проекта..." autocomplete="off" />
+      <div id="cmdList" class="cmd-list"></div>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container"></div>
+  <script src="app.js"></script>
+  <script src="data.js"></script>
+</body>
+</html>
